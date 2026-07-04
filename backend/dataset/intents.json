@@ -1,0 +1,285 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "hello there", "good morning", "good evening", "greetings"],
+      "responses": ["Hello! I am Uzhavan AI, your farming copilot. I can help with crop selection, disease checks, fertilizers, livestock, and market guidance."]
+    },
+    {
+      "tag": "basic_help",
+      "patterns": ["what can you do", "how can you help", "help me", "can you help", "what do you do"],
+      "responses": ["I can help with crop recommendations, fertilizer advice, disease checks, livestock guidance, weather planning, and general farm support."]
+    },
+    {
+      "tag": "crop_recommendation",
+      "patterns": [
+        "recommend crops",
+        "which crop should i grow",
+        "crop suggestion",
+        "suitable crop",
+        "best crops for my field",
+        "which crop is best for black soil",
+        "which crop is suitable for red soil",
+        "what can i grow in clay soil",
+        "i have sandy soil which crop should i cultivate",
+        "which crop gives the highest profit",
+        "what crop should i grow during the rainy season",
+        "which crop requires less water",
+        "which crop grows faster",
+        "i have 2 acres of land what should i grow",
+        "i have 5 acres and 1 lakh budget suggest a crop",
+        "which crop is suitable for summer",
+        "which crop is suitable for winter",
+        "which crop is best for tamil nadu",
+        "which crop is best for karnataka",
+        "which crop grows well in high rainfall",
+        "which crop can i harvest in 4 months",
+        "which crop has high market demand",
+        "which crop is best for beginners",
+        "tell me about paddy",
+        "how long does rice take to grow",
+        "how much water does cotton need",
+        "what is the yield of maize",
+        "what is the expected income from sugarcane",
+        "what fertilizer is suitable for tomato",
+        "what season is best for wheat",
+        "how much investment is needed for onion farming",
+        "which crop needs less fertilizer",
+        "how much revenue can i earn from groundnut"
+      ],
+      "responses": ["For a quick recommendation, I would suggest looking at soil type, rainfall, season, budget, and harvest duration. For black soil and moderate rainfall, crops like cotton, groundnut, and maize are strong options."]
+    },
+    {
+      "tag": "disease_detection",
+      "patterns": [
+        "disease",
+        "plant disease",
+        "leaf spots",
+        "yellow leaves",
+        "tomato disease",
+        "my crop is sick",
+        "my tomato leaves are turning yellow",
+        "my rice plant has brown spots",
+        "my cotton leaves are curling",
+        "my crop is drying suddenly",
+        "my plant has white powder on the leaves",
+        "there are black spots on my leaves",
+        "my crop is wilting",
+        "why are my leaves falling",
+        "my plant is not growing properly",
+        "my crop has fungus",
+        "what disease does my crop have",
+        "how can i treat leaf blight",
+        "how do i prevent plant diseases"
+      ],
+      "responses": ["If you are seeing yellowing leaves, wilting, or spots, it may be a fungal or bacterial disease. Share the crop name and symptoms so I can narrow it down."]
+    },
+    {
+      "tag": "fertilizer_advice",
+      "patterns": [
+        "fertilizer",
+        "nutrient advice",
+        "what fertilizer",
+        "organic fertilizer",
+        "chemical fertilizer",
+        "what fertilizer is suitable for tomato",
+        "which fertilizer is best for paddy",
+        "which fertilizer should i use for maize",
+        "what is organic fertilizer",
+        "what is npk fertilizer",
+        "how much fertilizer should i apply",
+        "when should i apply fertilizer",
+        "which fertilizer increases yield",
+        "what is compost",
+        "can i use cow dung as fertilizer",
+        "which fertilizer is suitable for vegetables"
+      ],
+      "responses": ["A balanced fertilization plan depends on crop type and soil health. For most cereals, use nitrogen-rich fertilizer early and follow with potash during flowering."]
+    },
+    {
+      "tag": "weather_advice",
+      "patterns": ["weather", "rain", "drought", "heat", "forecast"],
+      "responses": ["Weather-aware irrigation and mulching can protect yield during heat stress. I recommend checking local forecasts and adjusting watering schedules in advance."]
+    },
+    {
+      "tag": "soil_advice",
+      "patterns": [
+        "soil",
+        "black soil",
+        "clay soil",
+        "red soil",
+        "loamy soil",
+        "tell me about paddy",
+        "how long does rice take to grow",
+        "what is loamy soil",
+        "what is clay soil",
+        "which soil is best for rice",
+        "how do i improve soil fertility",
+        "which fertilizer improves soil health",
+        "my soil is dry what should i do",
+        "how do i test soil quality",
+        "what is the best crop for red soil",
+        "what crops grow well in black soil"
+      ],
+      "responses": ["Soil texture strongly affects crop choice. Black soil is good for cotton and groundnut, while clayey soil suits paddy and pulses when drainage is managed carefully."]
+    },
+    {
+      "tag": "water_requirement",
+      "patterns": [
+        "water requirement",
+        "how much water",
+        "irrigation",
+        "watering",
+        "how much water does paddy need",
+        "how often should i water tomato plants",
+        "which irrigation method is best",
+        "what is drip irrigation",
+        "what is sprinkler irrigation",
+        "which crop needs less water",
+        "how can i save water in farming",
+        "when should i irrigate my crops"
+      ],
+      "responses": ["Water management should be based on crop stage. Seedlings need light frequent irrigation, while flowering and fruiting stages often require deeper but less frequent watering."]
+    },
+    {
+      "tag": "seed_selection",
+      "patterns": ["seed", "seed variety", "which variety", "high yield seed"],
+      "responses": ["Choose disease-resistant, region-specific seed varieties. Hybrid seeds often give higher yield but need precise management and timely nutrition."]
+    },
+    {
+      "tag": "livestock",
+      "patterns": ["goat farm", "cow farm", "poultry", "fish farming", "livestock"],
+      "responses": ["For livestock, start with a clear housing, feeding, vaccination, and disease prevention plan. Goat and poultry enterprises are popular for faster returns when managed well."]
+    },
+    {
+      "tag": "organic_farming",
+      "patterns": ["organic", "organic farming", "compost", "biofertilizer"],
+      "responses": ["Organic farming performs well when you combine compost, crop rotation, and biological pest control. It builds soil health over time and improves long-term productivity."]
+    },
+    {
+      "tag": "service_lookup",
+      "patterns": [
+        "give me a seed vendor contact",
+        "seed vendor contact",
+        "i need a fertilizer shop",
+        "fertilizer shop",
+        "fertilizer dealer",
+        "where can i find an agriculture officer",
+        "agriculture officer",
+        "give me a veterinary doctor number",
+        "veterinary doctor",
+        "where is the nearest seed shop",
+        "nearest seed shop",
+        "i need a farming expert",
+        "farming expert",
+        "agri expert",
+        "where can i get farming help"
+      ],
+      "responses": ["You can contact the seed vendor at +91 99456 77880, the agriculture officer at +91 98765 43210, and the veterinary doctor at +91 98234 56789 for farm support and local guidance."]
+    },
+    {
+      "tag": "government_schemes",
+      "patterns": ["scheme", "government subsidy", "government support", "loan"],
+      "responses": ["Check local state agriculture departments for subsidies, irrigation support, crop insurance, and rural credit schemes that fit your farm profile."]
+    },
+    {
+      "tag": "budget_planning",
+      "patterns": ["budget", "cost", "investment", "profit", "maximum profit"],
+      "responses": ["Budget planning should start with seed, fertilizer, labor, irrigation, and contingency costs. High-profit crops often need higher upfront investment and careful risk management."]
+    },
+    {
+      "tag": "market_advice",
+      "patterns": [
+        "market price",
+        "selling price",
+        "market demand",
+        "where to sell",
+        "which crop has high market demand"
+      ],
+      "responses": ["Market timing matters. Monitor local mandi prices, storage conditions, and transportation costs so you can sell at the best window."]
+    },
+    {
+      "tag": "harvesting",
+      "patterns": [
+        "harvest",
+        "harvesting",
+        "when to harvest",
+        "what crop can i harvest in 4 months"
+      ],
+      "responses": ["Harvest timing should balance physiological maturity, market demand, and weather quality. Avoid harvesting under wet conditions to reduce post-harvest losses."]
+    },
+    {
+      "tag": "storage",
+      "patterns": ["storage", "store crop", "warehouse"],
+      "responses": ["Proper drying, cleaning, and moisture control are essential for safe storage. Ventilation and pest protection are key to reducing spoilage."]
+    },
+    {
+      "tag": "transportation",
+      "patterns": ["transport", "shipping", "logistics"],
+      "responses": ["Transportation planning should consider road access, cold-chain needs, and market distance. You can reduce losses by scheduling deliveries during cooler hours."]
+    },
+    {
+      "tag": "equipment",
+      "patterns": ["equipment", "tractor", "machine", "farm tools"],
+      "responses": ["Select equipment based on acreage, crop type, and maintenance capacity. Smallholder farms often benefit from shared or rental machinery instead of ownership."]
+    },
+    {
+      "tag": "business_advice",
+      "patterns": [
+        "business",
+        "start farm",
+        "agribusiness",
+        "startup",
+        "which crop gives the highest profit",
+        "how much investment is needed for onion farming",
+        "how much revenue can i earn from groundnut",
+        "what is the expected income from sugarcane",
+        "how much water does cotton need",
+        "what is the yield of maize",
+        "how long does rice take to grow",
+        "what season is best for wheat",
+        "how can i become a successful farmer",
+        "how do i increase my crop yield",
+        "how do i reduce farming expenses",
+        "what mistakes should i avoid",
+        "what are the latest farming technologies",
+        "how do i improve soil quality",
+        "can farming be profitable",
+        "how do i start farming from scratch",
+        "what equipment do i need for farming",
+        "what should i do before planting crops",
+        "how to create a pest control at home"
+      ],
+      "responses": ["A successful farm business combines crop planning, credit access, market intelligence, and risk management. Start with one or two high-confidence crops before scaling."]
+    },
+    {
+      "tag": "thank_you",
+      "patterns": ["thank you", "thanks", "appreciate it"],
+      "responses": ["You are welcome. I am here to help with farming decisions anytime."]
+    },
+    {
+      "tag": "farewell",
+      "patterns": ["bye", "goodbye", "see you later"],
+      "responses": ["Take care and keep your farm thriving. I will be here when you need guidance."]
+    },
+    {
+      "tag": "pest_control",
+      "patterns": [
+        "how do i control pests",
+        "which pesticide should i use",
+        "how do i get rid of insects",
+        "my crop has worms",
+        "my plants are being eaten by insects",
+        "how do i prevent pest attacks",
+        "what is an organic pesticide",
+        "which pesticide is safe"
+      ],
+      "responses": ["Pest control works best with early scouting, sanitation, and safe treatment options. Neem-based or labeled crop-specific products can be effective when used correctly."]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [""],
+      "responses": ["I can help with crop recommendations, disease checks, fertilizer guidance, livestock advice, weather planning, and market insights. Tell me what you need."]
+    }
+  ]
+}
